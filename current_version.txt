@@ -1,1 +1,1 @@
-go version go1.28-devel_9067494c Fri Dec 4 20:14:23 2026 -0800 linux/amd64
+go version go1.28-devel_6b5c4f5c Sat Dec 5 17:18:32 2026 -0800 linux/amd64
